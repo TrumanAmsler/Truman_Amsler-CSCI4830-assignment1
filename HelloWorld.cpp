@@ -9,7 +9,7 @@ using namespace std;
 int main() 
 { 
     // prints hello world 
-    std::cout << "Hello from MAIN CONFLICT!\n";
+std::cout << "Hello from BOTH (resolved)!\n";
       
     return 0; 
 } 
