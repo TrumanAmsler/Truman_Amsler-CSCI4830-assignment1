@@ -9,7 +9,7 @@ using namespace std;
 int main() 
 { 
     // prints hello world 
-    std::cout<<"Hello from MAIN!\n"; 
+    std::cout<<"Hello from BRANCH!\n"; 
       
     return 0; 
 } 
