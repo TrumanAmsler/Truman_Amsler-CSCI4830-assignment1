@@ -9,7 +9,7 @@ using namespace std;
 int main() 
 { 
     // prints hello world 
-    cout<<"Hello World!!!!!!!"; 
+    std::cout<<"Hello from MAIN!\n"; 
       
     return 0; 
 } 
